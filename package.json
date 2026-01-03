@@ -1,0 +1,21 @@
+{
+  "name": "canteen-website",
+  "version": "1.0.0",
+  "description": "Canteen Management System Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BATU994/canteen_website.git"
+  },
+  "author": "",
+  "license": "MIT"
+}
